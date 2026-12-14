@@ -30,3 +30,7 @@ roots = ["Statements", "Main"]
 [[lean_lib]]
 name = "Challenge"
 srcDir = ".."
+
+[[lean_lib]]
+name = "Block"
+srcDir = "../../tools/BlockLean"
